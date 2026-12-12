@@ -1,0 +1,16 @@
+.env
+client_config_local.py
+session.json
+recruiters.csv
+email_sent_history.csv
+suppression_list.csv
+clients/
+scratch/
+outbox_test/
+logs/
+backups/
+analytics_report.html
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
